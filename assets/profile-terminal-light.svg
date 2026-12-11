@@ -1,56 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="346" viewBox="0 0 960 346" role="img" aria-labelledby="title desc">
-  <title id="title">Maicol Montoya — Full Stack Developer</title>
-  <desc id="desc">Linux terminal profile. Software Engineering. Armenia, Colombia. Building scalable software. Java and Spring Boot.</desc>
-  <defs>
-    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M 24 0 H 0 V 24" fill="none" stroke="#D1E3F1" stroke-width="0.7"/></pattern>
-    <clipPath id="window"><rect x="8" y="8" width="944" height="330" rx="15"/></clipPath>
-    <style>
-      .mono { font-family: "SFMono-Regular", Consolas, "Liberation Mono", monospace; }
-      .sans { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; }
-      .cursor { animation: blink 1.4s step-end infinite; }
-      @keyframes blink { 50% { opacity: 0; } }
-      @media (prefers-reduced-motion: reduce) { .cursor { animation: none; } }
-    </style>
-  </defs>
-  <rect x="8" y="8" width="944" height="330" rx="15" fill="#F4F8FC" stroke="#B6CCDF" stroke-width="2"/>
-  <g clip-path="url(#window)">
-    <rect x="8" y="8" width="944" height="41" fill="#E4EEF8"/>
-    <path d="M8 49H952" stroke="#B6CCDF"/>
-    <rect x="8" y="50" width="944" height="288" fill="url(#grid)" opacity=".36"/>
-    <circle cx="30" cy="29" r="5" fill="#486680" opacity=".60"/>
-    <circle cx="48" cy="29" r="5" fill="#0369A1" opacity=".75"/>
-    <circle cx="66" cy="29" r="5" fill="#0E7490"/>
-    <text class="mono" x="480" y="34" text-anchor="middle" font-size="13" fill="#486680">maicol@linux: ~ / profile</text>
-    <text class="mono" x="928" y="34" text-anchor="end" font-size="12" fill="#0369A1">profile.sh</text>
-
-    <text class="mono" x="36" y="86" font-size="15" fill="#0E7490">maicol@linux</text>
-    <text class="mono" x="155" y="86" font-size="15" fill="#486680">:~$</text>
-    <text class="mono" x="193" y="86" font-size="15" fill="#142C47">whoami</text>
-    <text class="sans" x="34" y="151" font-size="49" font-weight="750" letter-spacing="-1.5" fill="#142C47">Maicol Montoya</text>
-    <text class="mono" x="36" y="188" font-size="21" font-weight="bold" fill="#0369A1">Full Stack Developer</text>
-    <path d="M36 207H464" stroke="#B6CCDF" stroke-width="1.2"/>
-    <text class="mono" x="36" y="236" font-size="15" fill="#486680">Software Engineering</text>
-    <text class="mono" x="36" y="262" font-size="14" fill="#486680">Backend / Frontend / Cloud</text>
-
-    <rect x="502" y="67" width="425" height="217" rx="10" fill="#EAF3FB" stroke="#B6CCDF"/>
-    <rect x="502" y="67" width="425" height="36" rx="10" fill="#E4EEF8"/>
-    <rect x="502" y="90" width="425" height="13" fill="#E4EEF8"/>
-    <path d="M502 103H927" stroke="#B6CCDF"/>
-    <text class="mono" x="519" y="90" font-size="13" fill="#0369A1">$ cat profile.yaml</text>
-    <g class="mono" font-size="13" fill="#486680">
-      <text x="520" y="134">subject:</text><text x="612" y="134" fill="#142C47">Maicol Montoya</text>
-      <text x="520" y="160">role:</text><text x="612" y="160" fill="#142C47">Software Engineering</text>
-      <text x="520" y="186">origin:</text><text x="612" y="186" fill="#142C47">Armenia, Colombia</text>
-      <text x="520" y="212">focus:</text><text x="612" y="212" fill="#142C47">Full Stack Developer</text>
-      <text x="520" y="238">status:</text><text x="612" y="238" fill="#0E7490">Building scalable software</text>
-      <text x="520" y="264">toolchain:</text><text x="612" y="264" fill="#142C47">Java ~ Spring Boot</text>
-    </g>
-
-    <path d="M8 300H952" stroke="#B6CCDF"/>
-    <rect x="8" y="301" width="944" height="37" fill="#E4EEF8"/>
-    <text class="mono" x="36" y="324" font-size="13" fill="#0E7490">maicol@linux:~$</text>
-    <rect class="cursor" x="162" y="310" width="9" height="17" rx="1" fill="#0369A1"/>
-    <circle cx="815" cy="319" r="4" fill="#0E7490"/>
-    <text class="mono" x="928" y="324" text-anchor="end" font-size="12" fill="#486680">BUILD MODE</text>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="206" viewBox="0 0 960 206" role="img" aria-labelledby="title">
+<title id="title">Maicol Montoya — Full Stack Developer</title>
+<defs><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#b0cce1" stroke-width=".6"/></pattern><linearGradient id="fade"><stop stop-color="#eaf4fb"/><stop offset="1" stop-color="#dcecf7"/></linearGradient></defs>
+<rect x="1" y="1" width="958" height="204" rx="12" fill="url(#fade)" stroke="#b0cce1"/>
+<rect x="2" y="2" width="956" height="202" rx="11" fill="url(#grid)" opacity=".33"/>
+<g fill="none" stroke="#1b67af" stroke-width="1.2"><path d="M570 24h25l18 18v118l-15 15h-21" opacity="0.18"/><circle cx="570" cy="24" r="2.7" fill="#027b9a" stroke="none"/><path d="M605 38h34l18 18v86l-15 15h-21" opacity="0.28"/><circle cx="605" cy="38" r="2.7" fill="#027b9a" stroke="none"/><path d="M640 52h43l18 18v54l-15 15h-21" opacity="0.38"/><circle cx="640" cy="52" r="2.7" fill="#027b9a" stroke="none"/><path d="M675 66h25l18 18v76l-15 15h-21" opacity="0.18"/><circle cx="675" cy="66" r="2.7" fill="#027b9a" stroke="none"/><path d="M710 24h34l18 18v100l-15 15h-21" opacity="0.28"/><circle cx="710" cy="24" r="2.7" fill="#027b9a" stroke="none"/><path d="M745 38h43l18 18v68l-15 15h-21" opacity="0.38"/><circle cx="745" cy="38" r="2.7" fill="#027b9a" stroke="none"/><path d="M780 52h25l18 18v90l-15 15h-21" opacity="0.18"/><circle cx="780" cy="52" r="2.7" fill="#027b9a" stroke="none"/><path d="M815 66h34l18 18v58l-15 15h-21" opacity="0.28"/><circle cx="815" cy="66" r="2.7" fill="#027b9a" stroke="none"/><path d="M850 24h43l18 18v82l-15 15h-21" opacity="0.38"/><circle cx="850" cy="24" r="2.7" fill="#027b9a" stroke="none"/></g>
+<path d="M34 42H120M34 42v-15" stroke="#027b9a" stroke-width="2" fill="none"/>
+<g font-family="monospace"><text x="34" y="62" fill="#027b9a" font-size="12" letter-spacing="2">MAICOL-DEV / SOFTWARE ENGINEERING</text><text x="32" y="117" font-family="system-ui,sans-serif" font-size="48" font-weight="750" fill="#102c48">Maicol Montoya</text><text x="35" y="150" font-size="19" fill="#027b9a">Full Stack Developer</text><text x="35" y="181" font-size="12" fill="#416786">JAVA / SPRING BOOT / BUILDING SCALABLE SOFTWARE</text></g>
+<g font-family="monospace" fill="#027b9a" stroke="#b0cce1">
+<rect x="657" y="52" width="246" height="104" rx="7" fill="#eaf4fb" stroke-width="1.3"/>
+<path d="M657 77H903" stroke="#b0cce1"/><circle cx="671" cy="64" r="3" fill="#027b9a" stroke="none"/><circle cx="683" cy="64" r="3" fill="#416786" stroke="none"/>
+<text x="890" y="68" text-anchor="end" font-size="10" stroke="none" fill="#416786">terminal</text>
+<text x="675" y="99" font-size="13" stroke="none">$ build --scale</text>
+<text x="675" y="120" font-size="11" stroke="none" fill="#416786">[OK] systems ready</text>
+<text x="675" y="140" font-size="13" stroke="none">maicol-dev:~$</text><rect x="781" y="129" width="7" height="14" stroke="none"><animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;.45;.5;.95;1" dur="1.4s" repeatCount="indefinite"/></rect>
+</g>
 </svg>
