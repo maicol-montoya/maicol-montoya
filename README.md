@@ -111,9 +111,9 @@ I build full stack applications with a focus on scalable backend systems, softwa
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=maicol-montoya&amp;show_icons=true&amp;hide_border=false&amp;border_radius=10&amp;cache_seconds=21600&amp;custom_title=GitHub%20Stats&amp;bg_color=0b1422&amp;title_color=38bdf8&amp;text_color=e5f3ff&amp;icon_color=67e8f9&amp;border_color=253b55">
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=maicol-montoya&amp;show_icons=true&amp;hide_border=false&amp;border_radius=10&amp;cache_seconds=21600&amp;custom_title=GitHub%20Stats&amp;bg_color=f4f8fc&amp;title_color=0369a1&amp;text_color=142c47&amp;icon_color=0e7490&amp;border_color=b6ccdf">
-    <img src="https://github-readme-stats.vercel.app/api?username=maicol-montoya&amp;show_icons=true&amp;hide_border=false&amp;border_radius=10&amp;cache_seconds=21600&amp;custom_title=GitHub%20Stats&amp;bg_color=f4f8fc&amp;title_color=0369a1&amp;text_color=142c47&amp;icon_color=0e7490&amp;border_color=b6ccdf" width="480" alt="GitHub statistics for maicol-montoya">
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=maicol-montoya&amp;theme=github_dark&amp;bg_color=0b1422&amp;title_color=38bdf8&amp;text_color=e5f3ff&amp;icon_color=67e8f9&amp;border_color=253b55">
+    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=maicol-montoya&amp;theme=github&amp;bg_color=f4f8fc&amp;title_color=0369a1&amp;text_color=142c47&amp;icon_color=0e7490&amp;border_color=b6ccdf">
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=maicol-montoya&amp;theme=github&amp;bg_color=f4f8fc&amp;title_color=0369a1&amp;text_color=142c47&amp;icon_color=0e7490&amp;border_color=b6ccdf" width="480" alt="GitHub statistics for maicol-montoya">
   </picture>
   <br><br>
   <picture>
